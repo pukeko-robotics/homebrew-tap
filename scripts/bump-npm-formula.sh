@@ -11,7 +11,8 @@
 # Needs: git, gh (authenticated), node, npm, curl, and sha256sum or shasum.
 set -euo pipefail
 
-die() {
+die()
+{
   echo "error: $*" >&2
   exit 1
 }
